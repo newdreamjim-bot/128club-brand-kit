@@ -211,6 +211,46 @@
       object-fit: contain;
       display: block;
     }
+    .preview-wide {
+      width: 100%;
+      max-width: 288px;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+      display: block;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+    }
+    .outro-frame {
+      width: 100%;
+      max-width: 288px;
+      aspect-ratio: 16 / 9;
+      background: #111317;
+      border: 1px solid var(--border-strong);
+      border-radius: 6px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 16px;
+    }
+    .outro-frame img {
+      width: 156px;
+      max-width: 78%;
+      height: auto;
+      display: block;
+    }
+    .outro-rule {
+      width: 36px;
+      height: 1.5px;
+      background: var(--gold);
+    }
+    .outro-caption {
+      font-family: var(--mono);
+      font-size: 11px;
+      letter-spacing: 0.08em;
+      color: var(--gray);
+    }
     .preview-square {
       width: 132px;
       height: 132px;
@@ -552,6 +592,57 @@
       </div>
     </section>
 
+    <section id="video-framing">
+      <div class="section-title">
+        <h2>分享会嘉宾视频包边素材（可选）</h2>
+        <span>不强制自剪，也可由主办方 10 秒免费无损包边</span>
+      </div>
+      <div class="asset-grid">
+      <article class="asset-card">
+        <div class="stage surface-dark">
+          <div class="outro-frame" aria-label="3 秒黑金克制片尾预览">
+            <img src="./assets/svg/top1-lockup-horizontal-dark.svg" alt="128 俱乐部黑金片尾主标">
+            <span class="outro-rule"></span>
+            <span class="outro-caption">OUTRO · 3.0s · 1920×1080 · 30fps</span>
+          </div>
+        </div>
+        <div class="asset-meta">
+          <div class="asset-head">
+            <h3>3 秒黑金克制片尾 MP4</h3>
+            <span class="tag">16:9 MP4</span>
+          </div>
+          <p class="asset-desc">1920×1080 · 30fps · 静音，不强制自剪，也可由主办方 10 秒免费无损包边</p>
+          <div class="asset-specs">
+            <code>128club-outro-16x9-3s.mp4</code>
+            <span>1920 × 1080 · 3s</span>
+          </div>
+          <div class="asset-actions">
+            <a class="btn btn-primary" href="https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v1.1.0/128club-outro-16x9-3s.mp4" download="128club-outro-16x9-3s.mp4">下载 MP4</a>
+          </div>
+        </div>
+      </article>
+      <article class="asset-card">
+        <div class="stage surface-dark">
+          <img class="preview-wide" src="https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v1.1.0/128club-intro-cover-r2-16x9.png" alt="16:9 嘉宾首帧封面构图参考图 PNG">
+        </div>
+        <div class="asset-meta">
+          <div class="asset-head">
+            <h3>16:9 嘉宾首帧封面构图参考图 PNG</h3>
+            <span class="tag">16:9 参考图</span>
+          </div>
+          <p class="asset-desc">双周分享会横屏首帧构图与字号层级示范，便于嘉宾统一封面留白与视觉克制感</p>
+          <div class="asset-specs">
+            <code>128club-intro-cover-r2-16x9.png</code>
+            <span>1920 × 1080 px</span>
+          </div>
+          <div class="asset-actions">
+            <a class="btn btn-primary" href="https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v1.1.0/128club-intro-cover-r2-16x9.png" download="128club-intro-cover-r2-16x9.png">下载 PNG</a>
+          </div>
+        </div>
+      </article>
+      </div>
+    </section>
+
     <section id="tokens">
       <div class="section-title">
         <h2>官方色彩 Token 与留白规范</h2>
@@ -613,7 +704,11 @@ curl -fsSLO https://github.com/newdreamjim-bot/128club-brand-kit/releases/downlo
 curl -fsSLO https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v1.0.0/128club-icon-dark.png
 curl -fsSLO https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v1.0.0/128club-icon-light.png
 curl -fsSLO https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v1.0.0/128club-icon-transparent-black.png
-curl -fsSLO https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v1.0.0/128club-icon-transparent-white.png</pre>
+curl -fsSLO https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v1.0.0/128club-icon-transparent-white.png
+
+# 按需直取分享会嘉宾视频包边素材（可选 · v1.1.0）
+curl -fsSLO https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v1.1.0/128club-outro-16x9-3s.mp4
+curl -fsSLO https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v1.1.0/128club-intro-cover-r2-16x9.png</pre>
       </div>
     </section>
   </main>

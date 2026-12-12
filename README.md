@@ -32,6 +32,15 @@
 - `assets/svg/top1-icon-transparent-black.svg`
 - `assets/svg/top1-icon-transparent-white.svg`
 
+### 分享会嘉宾视频包边素材（GitHub Release `v1.1.0` · 可选）
+
+不强制自剪，也可由主办方 10 秒免费无损包边：
+
+| Release 资产 | 规格 | 说明 |
+| :--- | :--- | :--- |
+| [`128club-outro-16x9-3s.mp4`](https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v1.1.0/128club-outro-16x9-3s.mp4) | `1920 × 1080 · 30fps · 3s · 静音` | 3 秒黑金克制片尾 MP4（不强制自剪，也可由主办方 10 秒免费无损包边） |
+| [`128club-intro-cover-r2-16x9.png`](https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v1.1.0/128club-intro-cover-r2-16x9.png) | `1920 × 1080 · 16:9` | 16:9 嘉宾首帧封面构图参考图 PNG |
+
 ## 官方色彩 Token
 
 | 名称 | HEX | 用途 |
