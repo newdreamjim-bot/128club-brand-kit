@@ -1,18 +1,19 @@
-# 128 俱乐部（128 CLUB）官方品牌视觉包 v2.0
+# 128 俱乐部（128 CLUB）官方品牌视觉包 v2.1
 
 在线展示页：<https://newdreamjim-bot.github.io/128club-brand-kit/>  
-发布版本：`v2.0.0` · 统一内存晶格图腾（Unified Memory Silicon Lattice Emblem）
+发布版本：`v2.1.0` · 统一内存晶格图腾（Unified Memory Silicon Lattice Emblem）& 3D 金属微距电影片尾 v3.1
 
-本品牌包提供 **128 俱乐部（128 CLUB）** 官方视觉母标 v2.0 全套纯矢量 SVG、超清 PNG、3 秒电影级片尾动效母带与声标资产、一键压缩包及视觉使用规范，供嘉宾海报、活动物料、视频片尾、表单抬头与自动化工作流直取。
+本品牌包提供 **128 俱乐部（128 CLUB）** 官方视觉母标全套纯矢量 SVG、超清 PNG、3D 金属微距电影片尾 v3.1 母带与独立无损声标 WAV、一键压缩包及视觉使用规范，供嘉宾海报、活动物料、视频片尾、表单抬头与自动化工作流直取。
 
 ---
 
 ## 分发架构与目录说明
 
-为保持线上静态仓库轻量且所有公开直链稳定可达，v2.0 采用双层托管结构：
+为保持线上静态仓库轻量且所有公开直链稳定可达，本品牌包采用分层托管结构：
 
 - **GitHub Pages（`main:/`）**：托管展示页 `index.html`、`README.md` 与 `assets/` 目录下的 **9 份纯矢量 SVG**（`assets/128club-*.svg`）。
-- **GitHub Release `v2.0.0`**：托管全部二进制交付物，共 15 件，包括 `128club-brand-kit-v2.0.zip`、**9 张无损超清 PNG**（`128club-*.png`）以及 **5 份片尾 / 声标 / 封面模板示例**。
+- **GitHub Release `v2.1.0`（最新片尾与声标母带）**：托管 **3D 金属微距片尾 v3.1 四件套**（`1080p60` / `4K60` / `静音版` / `独立无损声标 WAV`）。
+- **GitHub Release `v2.0.0`（视觉母标与封面模板）**：托管 `128club-brand-kit-v2.0.zip`、**9 张无损超清 PNG**（`128club-*.png`）以及 `16:9` 嘉宾首帧封面模板示例（历史片尾版本完整归档保留）。
 - **ZIP 压缩包目录结构（解压后共 19 个干净文件）**：
   - `svg/`：9 份纯矢量 SVG
   - `png/`：9 张超清 PNG
@@ -60,17 +61,17 @@
 
 ---
 
-## 3 秒电影级片尾动效、声标与封面模板示例（Release `v2.0.0` · 5 件）
+## 3D 金属微距片尾 v3.1、独立无损声标与封面模板（Release `v2.1.0` + `v2.0.0`）
 
-全部三条片尾均为 `3.000s`（180 帧、60fps CFR、H.264 High、BT.709、末帧全黑），有声版母带响度为 `-16.0 LUFS` / `-5.2 dBTP`，静音伴生版音轨采样全零。
+最新 v3.1 片尾四件套采用 **3D 金属微距片尾 · 60fps BT.709 · 1080p60 / 4K60 / 静音版 / 独立无损声标 WAV** 标准交付：全部三条视频均为 `3.000s`（180 帧、60fps CFR、H.264 High、BT.709 `1/1/1`、末帧全黑），有声版母带响度为 `-16.0 LUFS` / `-2.0 dBTP`（兼容单声道折合），静音伴生版音轨采样全零。
 
 | 文件名 | 规格与体积 | 说明 | 直链下载 |
 | :--- | :--- | :--- | :--- |
-| `128club-outro-v2-1080p60.mp4` | 1080p 60fps · 1.59 MB | 含定制电影声标主版，适合常规分享与成片直接拼接 | [下载 MP4](https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v2.0.0/128club-outro-v2-1080p60.mp4) |
-| `128club-outro-v2-4k60.mp4` | 4K 60fps · 5.27 MB | 剪辑大师母带版（3840×2160），含定制电影声标 | [下载 MP4](https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v2.0.0/128club-outro-v2-4k60.mp4) |
-| `128club-outro-v2-silent-1080p60.mp4` | 1080p 60fps · 1.50 MB | 全零静音伴生版，适合已含配乐或需自定义收尾音频的成片 | [下载 MP4](https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v2.0.0/128club-outro-v2-silent-1080p60.mp4) |
-| `outro_v2_audio_only.wav` | 3.000s PCM 48kHz · 563 KB | 无损电影声标 WAV 立体声母带（`-16.0 LUFS`） | [下载 WAV](https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v2.0.0/outro_v2_audio_only.wav) |
-| `128club-intro-cover-v2-16x9.png` | 1920×1080 PNG · 160 KB | **模板示例**：16:9 嘉宾首帧封面排版参考示例，实际发布时请替换为当期期号、主题与主讲人信息 | [下载模板示例 PNG](https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v2.0.0/128club-intro-cover-v2-16x9.png) |
+| `128club-outro-v31-1080p60.mp4` | 1080p 60fps BT.709 · 1.59 MB | **v3.1 主版**：3D 金属微距片尾含定制电影声标，适合常规分享与成片直接拼接 | [下载 MP4 (v2.1.0)](https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v2.1.0/128club-outro-v31-1080p60.mp4) |
+| `128club-outro-v31-4k60.mp4` | 4K 60fps BT.709 · 5.19 MB | **v3.1 4K 母带**：3840×2160 剪辑大师母带版，含定制电影声标 | [下载 MP4 (v2.1.0)](https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v2.1.0/128club-outro-v31-4k60.mp4) |
+| `128club-outro-v31-silent-1080p60.mp4` | 1080p 60fps BT.709 · 1.50 MB | **v3.1 静音版**：全零静音伴生版，适合已含配乐或需自定义收尾音频的成片 | [下载 MP4 (v2.1.0)](https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v2.1.0/128club-outro-v31-silent-1080p60.mp4) |
+| `outro_v31_audio_only.wav` | 3.000s PCM 24-bit 48kHz · 864 KB | **v3.1 独立无损声标 WAV**：立体声母带（`-16.0 LUFS` / `-2.0 dBTP`） | [下载 WAV (v2.1.0)](https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v2.1.0/outro_v31_audio_only.wav) |
+| `128club-intro-cover-v2-16x9.png` | 1920×1080 PNG · 160 KB | **模板示例（v2.0.0）**：16:9 嘉宾首帧封面排版参考示例，实际发布时请替换为当期期号、主题与主讲人信息 | [下载模板示例 PNG](https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v2.0.0/128club-intro-cover-v2-16x9.png) |
 
 ---
 
@@ -112,10 +113,12 @@ curl -fsSLO https://github.com/newdreamjim-bot/128club-brand-kit/releases/downlo
 curl -fsSLO https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v2.0.0/128club-lockup-horizontal-light.png
 curl -fsSLO https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v2.0.0/128club-icon-dark.png
 
-# 按需拉取 3 秒电影级片尾、声标 WAV 与嘉宾首帧封面模板示例（Release v2.0.0）
-curl -fsSLO https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v2.0.0/128club-outro-v2-1080p60.mp4
-curl -fsSLO https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v2.0.0/128club-outro-v2-4k60.mp4
-curl -fsSLO https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v2.0.0/128club-outro-v2-silent-1080p60.mp4
-curl -fsSLO https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v2.0.0/outro_v2_audio_only.wav
+# 按需拉取 3D 金属微距片尾 v3.1 与独立无损声标 WAV（Release v2.1.0）
+curl -fsSLO https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v2.1.0/128club-outro-v31-1080p60.mp4
+curl -fsSLO https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v2.1.0/128club-outro-v31-4k60.mp4
+curl -fsSLO https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v2.1.0/128club-outro-v31-silent-1080p60.mp4
+curl -fsSLO https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v2.1.0/outro_v31_audio_only.wav
+
+# 按需拉取 16:9 嘉宾首帧封面模板示例（Release v2.0.0）
 curl -fsSLO https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v2.0.0/128club-intro-cover-v2-16x9.png
 ```
