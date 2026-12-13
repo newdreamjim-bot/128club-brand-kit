@@ -3,20 +3,24 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>128 俱乐部（128 CLUB）官方品牌 Logo 下载中心</title>
-  <meta name="description" content="128 俱乐部（128 CLUB）官方品牌视觉母标（Scheme B v2）高清 PNG、纯矢量 SVG 与色彩规范一键下载。">
+  <title>128 俱乐部（128 CLUB）官方品牌视觉包 v2.0</title>
+  <meta name="description" content="128 俱乐部（128 CLUB）官方品牌视觉包 v2.0：统一内存晶格图腾纯矢量 SVG、超清 PNG、3 秒电影级片尾母带、色彩规范与自动化直链一键下载。">
   <style>
     :root {
-      --obsidian: #111317;
-      --obsidian-elev: #181B21;
-      --obsidian-card: #1C2028;
-      --border: rgba(245, 242, 235, 0.12);
-      --border-strong: rgba(200, 169, 110, 0.36);
-      --gallery: #F5F2EB;
+      --bg-cinema: #0E0E11;
+      --bg-obsidian: #111317;
+      --bg-surface: #15181E;
+      --bg-elev: #1A1E26;
+      --border: rgba(245, 242, 235, 0.11);
+      --border-soft: rgba(245, 242, 235, 0.07);
+      --border-gold: rgba(200, 169, 110, 0.38);
+      --ivory: #F5F2EB;
       --gold: #C8A96E;
-      --bronze: #9E7D43;
-      --gray: #8E95A2;
-      --radius: 12px;
+      --deep-gold: #9E7D43;
+      --aluminum: #8E95A2;
+      --error: #E58C7D;
+      --radius: 14px;
+      --radius-sm: 9px;
       --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
       --sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", sans-serif;
     }
@@ -24,8 +28,8 @@
     html, body {
       margin: 0;
       padding: 0;
-      background: var(--obsidian);
-      color: var(--gallery);
+      background: var(--bg-cinema);
+      color: var(--ivory);
       font-family: var(--sans);
       line-height: 1.6;
       -webkit-font-smoothing: antialiased;
@@ -34,135 +38,209 @@
     a { color: inherit; text-decoration: none; }
     .wrap {
       width: 100%;
-      max-width: 1120px;
+      max-width: 1160px;
       margin: 0 auto;
-      padding: 0 20px;
+      padding: 0 24px;
     }
+
+    /* Hero */
     header.hero {
+      position: relative;
       border-bottom: 1px solid var(--border);
-      padding: 40px 0 36px;
-      background: var(--obsidian);
+      padding: 48px 0 44px;
+      background:
+        radial-gradient(640px 260px at 18% 0%, rgba(200, 169, 110, 0.08), transparent 70%),
+        linear-gradient(180deg, #13161C 0%, var(--bg-cinema) 100%);
+    }
+    .hero-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 24px;
+      flex-wrap: wrap;
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--mono);
+      font-size: 12px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--gold);
+      background: rgba(200, 169, 110, 0.09);
+      border: 1px solid var(--border-gold);
+      padding: 4px 11px;
+      border-radius: 999px;
+    }
+    .eyebrow-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--gold);
+    }
+    .hero-meta-badges {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      font-family: var(--mono);
+      font-size: 12px;
+      color: var(--aluminum);
+    }
+    .hero-meta-badges span {
+      padding: 3px 9px;
+      border-radius: 6px;
+      background: rgba(245, 242, 235, 0.04);
+      border: 1px solid var(--border-soft);
     }
     .hero-inner {
       display: flex;
       flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
-      gap: 24px;
+      gap: 28px;
     }
     .hero-brand {
       display: flex;
       flex-direction: column;
       gap: 14px;
-      max-width: 640px;
+      max-width: 660px;
+      min-width: 0;
+    }
+    .hero-logo-frame {
+      display: inline-flex;
+      align-items: center;
+      max-width: 100%;
     }
     .hero-logo {
-      width: 320px;
+      width: 390px;
       max-width: 100%;
       height: auto;
       display: block;
-      margin-left: -12px;
+      margin-left: -46px;
     }
     .hero-sub {
       margin: 0;
       font-size: 15px;
-      color: var(--gray);
+      color: var(--aluminum);
     }
     .hero-sub strong {
-      color: var(--gallery);
+      color: var(--ivory);
       font-weight: 600;
     }
     .hero-cta {
       display: flex;
       flex-direction: column;
       align-items: flex-start;
-      gap: 8px;
+      gap: 9px;
     }
+
+    /* Buttons */
     .btn {
       display: inline-flex;
       align-items: center;
       justify-content: center;
       gap: 8px;
       padding: 10px 16px;
-      border-radius: 8px;
-      font-size: 14px;
+      border-radius: var(--radius-sm);
+      font-size: 13.5px;
       font-weight: 600;
       cursor: pointer;
       border: 1px solid transparent;
-      transition: background 0.16s ease, border-color 0.16s ease, color 0.16s ease;
+      transition: background 0.16s ease, border-color 0.16s ease, color 0.16s ease, transform 0.12s ease;
       white-space: nowrap;
+      max-width: 100%;
+      font-family: inherit;
     }
+    .btn:active { transform: translateY(1px); }
     .btn-zip {
       background: var(--gold);
-      color: var(--obsidian);
-      padding: 13px 22px;
+      color: var(--bg-cinema);
+      padding: 14px 24px;
       font-size: 15px;
+      box-shadow: 0 8px 24px rgba(200, 169, 110, 0.16);
     }
-    .btn-zip:hover {
-      background: #D7BA83;
-    }
+    .btn-zip:hover { background: #D7BA83; }
     .btn-primary {
-      background: var(--gallery);
-      color: var(--obsidian);
+      background: var(--ivory);
+      color: var(--bg-obsidian);
     }
-    .btn-primary:hover {
-      background: #FFFFFF;
-    }
+    .btn-primary:hover { background: #FFFFFF; }
     .btn-ghost {
       background: transparent;
-      color: var(--gallery);
+      color: var(--ivory);
       border-color: var(--border);
     }
     .btn-ghost:hover {
       border-color: var(--gold);
       color: var(--gold);
     }
+    .btn-ghost.is-error {
+      border-color: rgba(229, 140, 125, 0.65);
+      color: var(--error);
+    }
     .zip-hint {
       font-size: 12px;
-      color: var(--gray);
+      color: var(--aluminum);
       font-family: var(--mono);
     }
-    main {
-      padding: 40px 0 64px;
-    }
-    section {
-      margin-bottom: 52px;
-    }
-    section:last-child {
-      margin-bottom: 0;
-    }
-    .section-title {
+
+    /* Main Layout */
+    main { padding: 48px 0 76px; }
+    section { margin-bottom: 60px; }
+    section:last-child { margin-bottom: 0; }
+    .section-head {
       display: flex;
       flex-wrap: wrap;
       align-items: baseline;
       justify-content: space-between;
       gap: 8px 16px;
-      margin: 0 0 20px;
-      padding-bottom: 12px;
+      margin: 0 0 22px;
+      padding-bottom: 13px;
       border-bottom: 1px solid var(--border);
     }
-    .section-title h2 {
+    .section-head h2 {
       margin: 0;
       font-size: 20px;
       font-weight: 600;
       letter-spacing: 0.01em;
+      color: var(--ivory);
     }
-    .section-title span {
+    .section-head span {
       font-size: 13px;
-      color: var(--gray);
+      color: var(--aluminum);
     }
+
+    /* Asset Cards */
     .asset-grid {
       display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
+      grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: 20px;
+      margin-bottom: 20px;
+    }
+    .asset-grid-4 {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 18px;
     }
     .asset-card {
-      background: var(--obsidian-elev);
+      background: var(--bg-surface);
       border: 1px solid var(--border);
       border-radius: var(--radius);
       overflow: hidden;
       display: flex;
       flex-direction: column;
+      transition: border-color 0.18s ease;
+    }
+    .asset-card:hover {
+      border-color: rgba(200, 169, 110, 0.34);
+    }
+    .asset-grid-horiz {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+      margin-bottom: 20px;
     }
     .stage {
       height: 196px;
@@ -171,98 +249,58 @@
       justify-content: center;
       padding: 24px;
       border-bottom: 1px solid var(--border);
+      position: relative;
     }
-    .checker-light {
-      background-color: #ECE9E2;
-      background-image:
-        linear-gradient(45deg, #D9D5CC 25%, transparent 25%),
-        linear-gradient(-45deg, #D9D5CC 25%, transparent 25%),
-        linear-gradient(45deg, transparent 75%, #D9D5CC 75%),
-        linear-gradient(-45deg, transparent 75%, #D9D5CC 75%);
-      background-size: 18px 18px;
-      background-position: 0 0, 0 9px, 9px -9px, -9px 0;
+    .stage-horiz {
+      height: 176px;
     }
     .checker-dark {
-      background-color: #171A20;
+      background-color: #14171D;
       background-image:
-        linear-gradient(45deg, #242933 25%, transparent 25%),
-        linear-gradient(-45deg, #242933 25%, transparent 25%),
-        linear-gradient(45deg, transparent 75%, #242933 75%),
-        linear-gradient(-45deg, transparent 75%, #242933 75%);
+        linear-gradient(45deg, #1E232C 25%, transparent 25%),
+        linear-gradient(-45deg, #1E232C 25%, transparent 25%),
+        linear-gradient(45deg, transparent 75%, #1E232C 75%),
+        linear-gradient(-45deg, transparent 75%, #1E232C 75%);
       background-size: 18px 18px;
       background-position: 0 0, 0 9px, 9px -9px, -9px 0;
     }
-    .solid-frame-dark {
+    .checker-light {
+      background-color: #EFECE5;
+      background-image:
+        linear-gradient(45deg, #DDD9D0 25%, transparent 25%),
+        linear-gradient(-45deg, #DDD9D0 25%, transparent 25%),
+        linear-gradient(45deg, transparent 75%, #DDD9D0 75%),
+        linear-gradient(-45deg, transparent 75%, #DDD9D0 75%);
+      background-size: 18px 18px;
+      background-position: 0 0, 0 9px, 9px -9px, -9px 0;
+    }
+    .solid-stage-dark {
       background: #1B1F27;
     }
-    .solid-frame-light {
+    .solid-stage-light {
       background: #232833;
-    }
-    .surface-light {
-      background: #F5F2EB;
-    }
-    .surface-dark {
-      background: #111317;
     }
     .preview-horiz {
       width: 100%;
-      max-width: 380px;
-      max-height: 112px;
+      max-width: 440px;
+      max-height: 118px;
       object-fit: contain;
       display: block;
     }
-    .preview-wide {
-      width: 100%;
-      max-width: 288px;
-      aspect-ratio: 16 / 9;
-      object-fit: cover;
-      display: block;
-      border-radius: 6px;
-      border: 1px solid var(--border);
-    }
-    .outro-frame {
-      width: 100%;
-      max-width: 288px;
-      aspect-ratio: 16 / 9;
-      background: #111317;
-      border: 1px solid var(--border-strong);
-      border-radius: 6px;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      gap: 10px;
-      padding: 16px;
-    }
-    .outro-frame img {
-      width: 156px;
-      max-width: 78%;
-      height: auto;
-      display: block;
-    }
-    .outro-rule {
-      width: 36px;
-      height: 1.5px;
-      background: var(--gold);
-    }
-    .outro-caption {
-      font-family: var(--mono);
-      font-size: 11px;
-      letter-spacing: 0.08em;
-      color: var(--gray);
-    }
     .preview-square {
+      width: 136px;
+      height: 136px;
+      object-fit: contain;
+      display: block;
+    }
+    .preview-icon-solid {
       width: 132px;
       height: 132px;
       object-fit: contain;
       display: block;
-      border-radius: 10px;
-      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.25);
-    }
-    .checker-light .preview-square,
-    .checker-dark .preview-square {
-      box-shadow: none;
-      border-radius: 0;
+      border-radius: 22px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.38);
+      border: 1px solid rgba(255, 255, 255, 0.08);
     }
     .asset-meta {
       padding: 18px 20px 20px;
@@ -275,40 +313,46 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 10px;
+      gap: 8px;
       flex-wrap: wrap;
     }
     .asset-head h3 {
       margin: 0;
-      font-size: 16px;
+      font-size: 15.5px;
       font-weight: 600;
+      color: var(--ivory);
     }
     .tag {
-      font-size: 12px;
+      font-size: 11.5px;
       font-family: var(--mono);
       color: var(--gold);
-      border: 1px solid var(--border-strong);
+      border: 1px solid var(--border-gold);
+      background: rgba(200, 169, 110, 0.07);
       padding: 2px 8px;
       border-radius: 999px;
     }
+    .tag-sample {
+      color: var(--ivory);
+      border-color: rgba(245, 242, 235, 0.3);
+      background: rgba(245, 242, 235, 0.08);
+    }
     .asset-desc {
       margin: 0;
-      font-size: 13.5px;
-      color: var(--gray);
+      font-size: 13px;
+      color: var(--aluminum);
     }
     .asset-specs {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 10px;
+      gap: 8px;
       flex-wrap: wrap;
-      font-size: 12px;
-      color: var(--gray);
+      font-size: 11.5px;
+      color: var(--aluminum);
       font-family: var(--mono);
-      padding-top: 2px;
     }
     .asset-specs code {
-      color: var(--gallery);
+      color: var(--ivory);
       background: rgba(245, 242, 235, 0.06);
       padding: 2px 7px;
       border-radius: 5px;
@@ -321,78 +365,319 @@
       padding-top: 8px;
       flex-wrap: wrap;
     }
-    .token-grid {
-      display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
-      gap: 14px;
-      margin-bottom: 20px;
-    }
-    .token-card {
-      background: var(--obsidian-elev);
+
+    /* Cinema Motion & Sonic Mark */
+    .cinema-card {
+      background: var(--bg-surface);
       border: 1px solid var(--border);
       border-radius: var(--radius);
-      padding: 14px;
-      text-align: left;
-      color: var(--gallery);
-      cursor: pointer;
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+      margin-bottom: 20px;
+    }
+    .cinema-viewport {
+      position: relative;
+      min-height: 290px;
+      background:
+        radial-gradient(ellipse 62% 58% at 50% 42%, rgba(200, 169, 110, 0.14) 0%, rgba(17, 19, 23, 0.9) 62%, #090A0D 100%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 32px 24px 28px;
+      border-right: 1px solid var(--border);
+      overflow: hidden;
+    }
+    .cinema-grid-bg {
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(245, 242, 235, 0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(245, 242, 235, 0.03) 1px, transparent 1px);
+      background-size: 36px 36px;
+      pointer-events: none;
+    }
+    .cinema-corner {
+      position: absolute;
+      width: 14px;
+      height: 14px;
+      border-color: rgba(200, 169, 110, 0.45);
+      border-style: solid;
+      pointer-events: none;
+    }
+    .c-tl { top: 16px; left: 16px; border-width: 1.5px 0 0 1.5px; }
+    .c-tr { top: 16px; right: 16px; border-width: 1.5px 1.5px 0 0; }
+    .c-bl { bottom: 16px; left: 16px; border-width: 0 0 1.5px 1.5px; }
+    .c-br { bottom: 16px; right: 16px; border-width: 0 1.5px 1.5px 0; }
+    .cinema-emblem {
+      width: 104px;
+      height: 104px;
+      object-fit: contain;
+      position: relative;
+      z-index: 1;
+      filter: drop-shadow(0 12px 28px rgba(0, 0, 0, 0.65));
+    }
+    .cinema-wordmark {
+      position: relative;
+      z-index: 1;
+      margin-top: 14px;
+      font-family: var(--mono);
+      font-size: 16px;
+      font-weight: 600;
+      letter-spacing: 0.28em;
+      color: var(--ivory);
+      padding-left: 0.28em;
+    }
+    .cinema-caption {
+      position: relative;
+      z-index: 1;
+      margin-top: 6px;
+      font-family: var(--mono);
+      font-size: 11.5px;
+      letter-spacing: 0.12em;
+      color: var(--gold);
+      text-transform: uppercase;
+      text-align: center;
+    }
+    .cinema-sonic-strip {
+      position: relative;
+      z-index: 1;
+      margin-top: 18px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+      font-family: var(--mono);
+      font-size: 11px;
+      color: var(--aluminum);
+    }
+    .cinema-sonic-strip span {
+      padding: 3px 9px;
+      border-radius: 6px;
+      background: rgba(14, 14, 17, 0.72);
+      border: 1px solid var(--border);
+    }
+    .cinema-info {
+      padding: 26px 26px 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 14px;
+    }
+    .cinema-badge {
+      align-self: flex-start;
+      font-family: var(--mono);
+      font-size: 11.5px;
+      color: var(--gold);
+      border: 1px solid var(--border-gold);
+      background: rgba(200, 169, 110, 0.08);
+      padding: 3px 10px;
+      border-radius: 999px;
+    }
+    .cinema-info h3 {
+      margin: 0;
+      font-size: 18px;
+      font-weight: 600;
+      color: var(--ivory);
+    }
+    .cinema-info p {
+      margin: 0;
+      font-size: 13.5px;
+      color: var(--aluminum);
+    }
+    .cinema-info code {
+      font-family: var(--mono);
+      font-size: 12px;
+      color: var(--gold);
+      background: rgba(200, 169, 110, 0.09);
+      padding: 1px 6px;
+      border-radius: 4px;
+    }
+    .cinema-specs {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+      padding-top: 4px;
+    }
+    .cinema-spec-item {
+      background: var(--bg-elev);
+      border: 1px solid var(--border-soft);
+      border-radius: 8px;
+      padding: 9px 12px;
+    }
+    .cinema-spec-item .k {
+      display: block;
+      font-family: var(--mono);
+      font-size: 11px;
+      color: var(--aluminum);
+    }
+    .cinema-spec-item .v {
+      display: block;
+      font-family: var(--mono);
+      font-size: 13px;
+      color: var(--ivory);
+      font-weight: 600;
+      margin-top: 2px;
+    }
+    .outro-grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+      margin-bottom: 18px;
+    }
+    .outro-grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+    }
+    .deliverable-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px 20px 20px;
       display: flex;
       flex-direction: column;
       gap: 10px;
+      transition: border-color 0.18s ease;
+    }
+    .deliverable-card:hover {
+      border-color: rgba(200, 169, 110, 0.36);
+    }
+    .deliverable-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .deliverable-top h3 {
+      margin: 0;
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--ivory);
+    }
+    .deliverable-file {
+      font-family: var(--mono);
+      font-size: 12px;
+      color: var(--ivory);
+      background: rgba(245, 242, 235, 0.06);
+      padding: 4px 8px;
+      border-radius: 6px;
+      align-self: flex-start;
+      word-break: break-all;
+    }
+
+    /* Color Tokens */
+    .token-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+      margin-bottom: 22px;
+    }
+    .token-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 15px;
+      text-align: left;
+      color: var(--ivory);
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
       font-family: inherit;
       transition: border-color 0.16s ease;
+      outline: none;
     }
-    .token-card:hover {
-      border-color: var(--gold);
-    }
+    .token-card:hover,
+    .token-card:focus-visible { border-color: var(--gold); }
     .swatch {
       width: 100%;
-      height: 52px;
+      height: 50px;
       border-radius: 8px;
       border: 1px solid rgba(255, 255, 255, 0.14);
     }
-    .token-name {
-      font-size: 14px;
-      font-weight: 600;
-    }
+    .token-name { font-size: 14px; font-weight: 600; }
     .token-hex-row {
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 8px;
+      flex-wrap: wrap;
       font-family: var(--mono);
       font-size: 13px;
       color: var(--gold);
     }
+    .token-hex {
+      user-select: text;
+      -webkit-user-select: text;
+    }
     .copy-pill {
       font-size: 11px;
-      color: var(--gray);
+      color: var(--aluminum);
       font-family: var(--sans);
+    }
+    .copy-pill.is-success {
+      color: var(--gold);
+    }
+    .copy-pill.is-error {
+      color: var(--error);
     }
     .token-role {
       font-size: 12.5px;
-      color: var(--gray);
+      color: var(--aluminum);
       line-height: 1.5;
     }
+    .token-role code {
+      font-family: var(--mono);
+      font-size: 11.5px;
+      color: var(--ivory);
+      background: rgba(245, 242, 235, 0.06);
+      padding: 1px 5px;
+      border-radius: 4px;
+    }
+
+    /* Rules & Architecture Box */
+    .rules-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+    }
     .rules-box {
-      background: var(--obsidian-elev);
+      background: var(--bg-surface);
       border: 1px solid var(--border);
       border-left: 3px solid var(--gold);
       border-radius: var(--radius);
       padding: 18px 20px;
     }
+    .rules-box h3 {
+      margin: 0 0 10px;
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--ivory);
+    }
     .rules-box ul {
       margin: 0;
       padding-left: 18px;
-      color: var(--gallery);
-      font-size: 14px;
+      color: var(--ivory);
+      font-size: 13.5px;
       display: grid;
-      gap: 8px;
+      gap: 7px;
     }
-    .rules-box li span {
-      color: var(--gray);
+    .rules-box li span { color: var(--aluminum); }
+    .rules-box code {
+      font-family: var(--mono);
+      font-size: 12px;
+      color: var(--gold);
+      background: rgba(200, 169, 110, 0.09);
+      padding: 1px 6px;
+      border-radius: 4px;
     }
+
+    /* Curl Code Card */
     .code-card {
-      background: var(--obsidian-elev);
+      background: var(--bg-surface);
       border: 1px solid var(--border);
       border-radius: var(--radius);
       overflow: hidden;
@@ -404,358 +689,624 @@
       gap: 12px;
       padding: 12px 16px;
       border-bottom: 1px solid var(--border);
-      background: var(--obsidian-card);
+      background: var(--bg-elev);
       flex-wrap: wrap;
     }
     .code-bar span {
-      font-size: 13px;
-      color: var(--gray);
+      font-size: 12.5px;
+      color: var(--aluminum);
       font-family: var(--mono);
+      word-break: break-all;
     }
     pre.curl-box {
       margin: 0;
-      padding: 16px;
+      padding: 18px;
       overflow-x: auto;
       font-family: var(--mono);
       font-size: 12.5px;
-      line-height: 1.65;
-      color: var(--gallery);
+      line-height: 1.7;
+      color: var(--ivory);
       max-width: 100%;
+      user-select: text;
+      -webkit-user-select: text;
     }
+
+    /* Footer */
     footer {
       border-top: 1px solid var(--border);
-      padding: 24px 0 36px;
-      color: var(--gray);
+      padding: 26px 0 40px;
+      color: var(--aluminum);
       font-size: 13px;
       display: flex;
       flex-wrap: wrap;
       justify-content: space-between;
       gap: 8px 16px;
     }
-    @media (max-width: 820px) {
+
+    @media (max-width: 1024px) {
+      .asset-grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .outro-grid-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 960px) {
+      .asset-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .cinema-card { grid-template-columns: 1fr; }
+      .cinema-viewport { border-right: none; border-bottom: 1px solid var(--border); }
+      .rules-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 720px) {
+      .asset-grid-horiz { grid-template-columns: 1fr; }
       .asset-grid { grid-template-columns: 1fr; }
+      .asset-grid-4 { grid-template-columns: 1fr; }
+      .outro-grid-3 { grid-template-columns: 1fr; }
+      .outro-grid-2 { grid-template-columns: 1fr; }
       .token-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     }
     @media (max-width: 480px) {
       .wrap { padding: 0 16px; }
-      header.hero { padding: 28px 0 24px; }
-      .hero-logo { width: 264px; margin-left: -10px; }
-      .btn-zip { width: 100%; }
+      header.hero { padding: 30px 0 28px; }
+      .hero-logo { width: 296px; margin-left: -34px; }
       .hero-cta { width: 100%; }
+      .btn-zip { width: 100%; }
+      .btn { white-space: normal; text-align: center; }
       .token-grid { grid-template-columns: 1fr; }
       .stage { height: 164px; padding: 18px; }
       .asset-meta { padding: 15px 16px 16px; }
+      .cinema-info { padding: 20px 16px; }
+      .cinema-specs { grid-template-columns: 1fr; }
     }
   </style>
 </head>
 <body>
   <header class="hero">
-    <div class="wrap hero-inner">
-      <div class="hero-brand">
-        <img class="hero-logo" src="./assets/svg/top1-lockup-horizontal-dark.svg" alt="128 俱乐部（128 CLUB）官方主标">
-        <p class="hero-sub"><strong>128 俱乐部官方品牌 Logo 下载中心</strong> · Scheme B v2 · 高清透明 PNG 与纯矢量 SVG</p>
+    <div class="wrap">
+      <div class="hero-top">
+        <span class="eyebrow"><span class="eyebrow-dot"></span>Brand Kit v2.0 · Unified Memory Lattice</span>
+        <div class="hero-meta-badges">
+          <span>9 Pure-Vector SVGs</span>
+          <span>9 Lossless PNGs</span>
+          <span>5 Cinema Outro Assets</span>
+          <span>0 &lt;text&gt; Outlined</span>
+        </div>
       </div>
-      <div class="hero-cta">
-        <a class="btn btn-zip" href="./128club-logo-kit-v1.0.zip" download="128club-logo-kit-v1.0.zip">一键下载全套 ZIP 包</a>
-        <span class="zip-hint">128club-logo-kit-v1.0.zip · 6 PNG + 6 SVG</span>
+      <div class="hero-inner">
+        <div class="hero-brand">
+          <div class="hero-logo-frame">
+            <img class="hero-logo" src="assets/128club-lockup-horizontal-dark.svg" alt="128 俱乐部（128 CLUB）统一内存晶格图腾横版主标">
+          </div>
+          <p class="hero-sub"><strong>128 俱乐部官方品牌视觉包 v2.0</strong> · 统一内存晶格图腾纯数学矢量精铸，全部 SVG 保留 4 模块独立语义 ID 且文字 100% 转曲；矢量由 Pages 托管，PNG / ZIP / 3 秒片尾母带由 Release v2.0.0 直链分发。</p>
+        </div>
+        <div class="hero-cta">
+          <a class="btn btn-zip" href="https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v2.0.0/128club-brand-kit-v2.0.zip" download="128club-brand-kit-v2.0.zip">一键下载全套 v2.0 ZIP 包</a>
+          <span class="zip-hint">Release v2.0.0 · 9 SVG + 9 PNG + README.md（共 19 文件）</span>
+        </div>
       </div>
     </div>
   </header>
 
   <main class="wrap">
     <section id="assets">
-      <div class="section-title">
-        <h2>官方主标下载（共 6 款）</h2>
-        <span>横版 PNG 均已去除底板为真透明底 · SVG 均为纯矢量路径</span>
+      <div class="section-head">
+        <h2>官方主标与图腾资产（共 9 款）</h2>
+        <span>页面实时渲染纯矢量 SVG · 下载提供 Release v2.0.0 超清 PNG 与 Pages 静态 SVG</span>
       </div>
+
+      <div class="asset-grid-horiz">
+        <article class="asset-card">
+          <div class="stage stage-horiz checker-dark">
+            <img class="preview-horiz" src="assets/128club-lockup-horizontal-dark.svg" alt="横版组合主标 · 暗底适用">
+          </div>
+          <div class="asset-meta">
+            <div class="asset-head">
+              <h3>横版组合主标 · 暗底适用</h3>
+              <span class="tag">透明底 · 1600×420</span>
+            </div>
+            <p class="asset-desc">暗色网页抬头、黑曜石主题活动海报、深色 PPT 首页与视频片头叠加</p>
+            <div class="asset-specs">
+              <code>128club-lockup-horizontal-dark</code>
+              <span>SVG + PNG</span>
+            </div>
+            <div class="asset-actions">
+              <a class="btn btn-primary" href="https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v2.0.0/128club-lockup-horizontal-dark.png" download="128club-lockup-horizontal-dark.png">下载 PNG</a>
+              <a class="btn btn-ghost" href="assets/128club-lockup-horizontal-dark.svg" download="128club-lockup-horizontal-dark.svg">下载 SVG</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="asset-card">
+          <div class="stage stage-horiz checker-light">
+            <img class="preview-horiz" src="assets/128club-lockup-horizontal-light.svg" alt="横版组合主标 · 浅底适用">
+          </div>
+          <div class="asset-meta">
+            <div class="asset-head">
+              <h3>横版组合主标 · 浅底适用</h3>
+              <span class="tag">透明底 · 1600×420</span>
+            </div>
+            <p class="asset-desc">专供腾讯问卷顶部 Logo、浅色文档抬头与白底海报（高对比黑曜炭文字）</p>
+            <div class="asset-specs">
+              <code>128club-lockup-horizontal-light</code>
+              <span>SVG + PNG</span>
+            </div>
+            <div class="asset-actions">
+              <a class="btn btn-primary" href="https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v2.0.0/128club-lockup-horizontal-light.png" download="128club-lockup-horizontal-light.png">下载 PNG</a>
+              <a class="btn btn-ghost" href="assets/128club-lockup-horizontal-light.svg" download="128club-lockup-horizontal-light.svg">下载 SVG</a>
+            </div>
+          </div>
+        </article>
+      </div>
+
       <div class="asset-grid">
-      <article class="asset-card">
-        <div class="stage surface-light">
-          <img class="preview-horiz" src="./assets/svg/top1-lockup-horizontal-light.svg" alt="横版主标 · 浅色背景适用（透明底）">
-        </div>
-        <div class="asset-meta">
-          <div class="asset-head">
-            <h3>横版主标 · 浅色背景适用（透明底）</h3>
-            <span class="tag">透明底 PNG</span>
+        <article class="asset-card">
+          <div class="stage checker-dark">
+            <img class="preview-square" src="assets/128club-emblem-dark.svg" alt="单图腾主标 · 暗底透明">
           </div>
-          <p class="asset-desc">浅色海报、腾讯问卷顶部 Logo、浅色 PPT 与文档抬头</p>
-          <div class="asset-specs">
-            <code>128club-logo-horizontal-light.png</code>
-            <span>1440 × 384 px</span>
+          <div class="asset-meta">
+            <div class="asset-head">
+              <h3>单图腾 · 暗底主用</h3>
+              <span class="tag">透明底</span>
+            </div>
+            <p class="asset-desc">画廊象牙白 <code>#F5F2EB</code> ＋ 香槟钛金 <code>#C8A96E</code>，适合深色背景自由排版</p>
+            <div class="asset-specs">
+              <code>128club-emblem-dark</code>
+              <span>1024 × 1024</span>
+            </div>
+            <div class="asset-actions">
+              <a class="btn btn-primary" href="https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v2.0.0/128club-emblem-dark.png" download="128club-emblem-dark.png">下载 PNG</a>
+              <a class="btn btn-ghost" href="assets/128club-emblem-dark.svg" download="128club-emblem-dark.svg">下载 SVG</a>
+            </div>
           </div>
-          <div class="asset-actions">
-            <a class="btn btn-primary" href="https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v1.0.0/128club-logo-horizontal-light.png" download="128club-logo-horizontal-light.png">下载 PNG</a>
-            <a class="btn btn-ghost" href="./assets/svg/top1-lockup-horizontal-light.svg" download="top1-lockup-horizontal-light.svg">下载 SVG</a>
+        </article>
+
+        <article class="asset-card">
+          <div class="stage checker-light">
+            <img class="preview-square" src="assets/128club-emblem-light.svg" alt="单图腾主标 · 浅底透明">
           </div>
-        </div>
-      </article>
-      <article class="asset-card">
-        <div class="stage checker-dark">
-          <img class="preview-horiz" src="./assets/svg/top1-lockup-horizontal-dark.svg" alt="横版主标 · 暗色背景适用（透明底）">
-        </div>
-        <div class="asset-meta">
-          <div class="asset-head">
-            <h3>横版主标 · 暗色背景适用（透明底）</h3>
-            <span class="tag">透明底 PNG</span>
+          <div class="asset-meta">
+            <div class="asset-head">
+              <h3>单图腾 · 浅底主用</h3>
+              <span class="tag">透明底</span>
+            </div>
+            <p class="asset-desc">黑曜炭 <code>#111317</code> ＋ 深钛金 <code>#9E7D43</code>，适合白底画册与浅色版面</p>
+            <div class="asset-specs">
+              <code>128club-emblem-light</code>
+              <span>1024 × 1024</span>
+            </div>
+            <div class="asset-actions">
+              <a class="btn btn-primary" href="https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v2.0.0/128club-emblem-light.png" download="128club-emblem-light.png">下载 PNG</a>
+              <a class="btn btn-ghost" href="assets/128club-emblem-light.svg" download="128club-emblem-light.svg">下载 SVG</a>
+            </div>
           </div>
-          <p class="asset-desc">暗色海报、黑曜石主题封面、深色视频片头与网页抬头</p>
-          <div class="asset-specs">
-            <code>128club-logo-horizontal-dark.png</code>
-            <span>1440 × 384 px</span>
+        </article>
+
+        <article class="asset-card">
+          <div class="stage checker-dark">
+            <img class="preview-square" src="assets/128club-lockup-stacked-dark.svg" alt="竖版组合主标 · 暗底透明">
           </div>
-          <div class="asset-actions">
-            <a class="btn btn-primary" href="https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v1.0.0/128club-logo-horizontal-dark.png" download="128club-logo-horizontal-dark.png">下载 PNG</a>
-            <a class="btn btn-ghost" href="./assets/svg/top1-lockup-horizontal-dark.svg" download="top1-lockup-horizontal-dark.svg">下载 SVG</a>
+          <div class="asset-meta">
+            <div class="asset-head">
+              <h3>竖版主标 · 暗底适用</h3>
+              <span class="tag">透明底</span>
+            </div>
+            <p class="asset-desc">晶格图腾与宽字距 <code>128 CLUB</code> 黄金比例居中锁位，适配封面与片尾定格</p>
+            <div class="asset-specs">
+              <code>128club-lockup-stacked-dark</code>
+              <span>1024 × 1024</span>
+            </div>
+            <div class="asset-actions">
+              <a class="btn btn-primary" href="https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v2.0.0/128club-lockup-stacked-dark.png" download="128club-lockup-stacked-dark.png">下载 PNG</a>
+              <a class="btn btn-ghost" href="assets/128club-lockup-stacked-dark.svg" download="128club-lockup-stacked-dark.svg">下载 SVG</a>
+            </div>
           </div>
-        </div>
-      </article>
-      <article class="asset-card">
-        <div class="stage solid-frame-dark">
-          <img class="preview-square" src="./assets/svg/top1-icon-light.svg" alt="方形图标 · 画廊米白实底">
-        </div>
-        <div class="asset-meta">
-          <div class="asset-head">
-            <h3>方形图标 · 画廊米白实底</h3>
-            <span class="tag">#F5F2EB 实底</span>
+        </article>
+      </div>
+
+      <div class="asset-grid-4">
+        <article class="asset-card">
+          <div class="stage solid-stage-light">
+            <img class="preview-icon-solid" src="assets/128club-icon-dark.svg" alt="方形实底头像 · 暗色主用">
           </div>
-          <p class="asset-desc">浅色系头像、文档角标、白色系卡片与印刷贴纸</p>
-          <div class="asset-specs">
-            <code>128club-icon-light.png</code>
-            <span>1024 × 1024 px</span>
+          <div class="asset-meta">
+            <div class="asset-head">
+              <h3>方形头像 · 曜黑实底</h3>
+              <span class="tag">#0E0E11 实底</span>
+            </div>
+            <p class="asset-desc">官方主头像、App Icon、微信/小红书/GitHub 圆形与圆角裁切安全版</p>
+            <div class="asset-specs">
+              <code>128club-icon-dark</code>
+              <span>1024 × 1024</span>
+            </div>
+            <div class="asset-actions">
+              <a class="btn btn-primary" href="https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v2.0.0/128club-icon-dark.png" download="128club-icon-dark.png">下载 PNG</a>
+              <a class="btn btn-ghost" href="assets/128club-icon-dark.svg" download="128club-icon-dark.svg">下载 SVG</a>
+            </div>
           </div>
-          <div class="asset-actions">
-            <a class="btn btn-primary" href="https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v1.0.0/128club-icon-light.png" download="128club-icon-light.png">下载 PNG</a>
-            <a class="btn btn-ghost" href="./assets/svg/top1-icon-light.svg" download="top1-icon-light.svg">下载 SVG</a>
+        </article>
+
+        <article class="asset-card">
+          <div class="stage solid-stage-dark">
+            <img class="preview-icon-solid" src="assets/128club-icon-light.svg" alt="方形实底头像 · 浅色版">
           </div>
-        </div>
-      </article>
-      <article class="asset-card">
-        <div class="stage solid-frame-light">
-          <img class="preview-square" src="./assets/svg/top1-icon-dark.svg" alt="方形图标 · 黑曜石炭黑实底">
-        </div>
-        <div class="asset-meta">
-          <div class="asset-head">
-            <h3>方形图标 · 黑曜石炭黑实底</h3>
-            <span class="tag">#111317 实底</span>
+          <div class="asset-meta">
+            <div class="asset-head">
+              <h3>方形头像 · 象牙白实底</h3>
+              <span class="tag">#F5F2EB 实底</span>
+            </div>
+            <p class="asset-desc">浅色主题头像、印刷贴纸与卡片角标，等比留白防裁切</p>
+            <div class="asset-specs">
+              <code>128club-icon-light</code>
+              <span>1024 × 1024</span>
+            </div>
+            <div class="asset-actions">
+              <a class="btn btn-primary" href="https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v2.0.0/128club-icon-light.png" download="128club-icon-light.png">下载 PNG</a>
+              <a class="btn btn-ghost" href="assets/128club-icon-light.svg" download="128club-icon-light.svg">下载 SVG</a>
+            </div>
           </div>
-          <p class="asset-desc">官方默认主头像、GitHub 组织标、暗调海报角标</p>
-          <div class="asset-specs">
-            <code>128club-icon-dark.png</code>
-            <span>1024 × 1024 px</span>
+        </article>
+
+        <article class="asset-card">
+          <div class="stage checker-light">
+            <img class="preview-square" src="assets/128club-icon-1bit-black.svg" alt="1-bit 纯黑单色图腾">
           </div>
-          <div class="asset-actions">
-            <a class="btn btn-primary" href="https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v1.0.0/128club-icon-dark.png" download="128club-icon-dark.png">下载 PNG</a>
-            <a class="btn btn-ghost" href="./assets/svg/top1-icon-dark.svg" download="top1-icon-dark.svg">下载 SVG</a>
+          <div class="asset-meta">
+            <div class="asset-head">
+              <h3>1-bit 纯黑单色图腾</h3>
+              <span class="tag">透明底 · #000000</span>
+            </div>
+            <p class="asset-desc">单色激光雕刻、CNC 蚀刻、物理印章与黑白文档盖章专用</p>
+            <div class="asset-specs">
+              <code>128club-icon-1bit-black</code>
+              <span>1024 × 1024</span>
+            </div>
+            <div class="asset-actions">
+              <a class="btn btn-primary" href="https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v2.0.0/128club-icon-1bit-black.png" download="128club-icon-1bit-black.png">下载 PNG</a>
+              <a class="btn btn-ghost" href="assets/128club-icon-1bit-black.svg" download="128club-icon-1bit-black.svg">下载 SVG</a>
+            </div>
           </div>
-        </div>
-      </article>
-      <article class="asset-card">
-        <div class="stage checker-light">
-          <img class="preview-square" src="./assets/svg/top1-icon-transparent-black.svg" alt="纯黑 1-bit 图标（透明底）">
-        </div>
-        <div class="asset-meta">
-          <div class="asset-head">
-            <h3>纯黑 1-bit 图标（透明底）</h3>
-            <span class="tag">透明底 PNG</span>
+        </article>
+
+        <article class="asset-card">
+          <div class="stage checker-dark">
+            <img class="preview-square" src="assets/128club-icon-1bit-white.svg" alt="1-bit 纯白单色图腾">
           </div>
-          <p class="asset-desc">浅底水印、单色激光雕刻、黑白文档盖章</p>
-          <div class="asset-specs">
-            <code>128club-icon-transparent-black.png</code>
-            <span>1024 × 1024 px</span>
+          <div class="asset-meta">
+            <div class="asset-head">
+              <h3>1-bit 纯白单色图腾</h3>
+              <span class="tag">透明底 · #FFFFFF</span>
+            </div>
+            <p class="asset-desc">视频透明角标、深色摄影底图叠加与暗色实体周边丝印</p>
+            <div class="asset-specs">
+              <code>128club-icon-1bit-white</code>
+              <span>1024 × 1024</span>
+            </div>
+            <div class="asset-actions">
+              <a class="btn btn-primary" href="https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v2.0.0/128club-icon-1bit-white.png" download="128club-icon-1bit-white.png">下载 PNG</a>
+              <a class="btn btn-ghost" href="assets/128club-icon-1bit-white.svg" download="128club-icon-1bit-white.svg">下载 SVG</a>
+            </div>
           </div>
-          <div class="asset-actions">
-            <a class="btn btn-primary" href="https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v1.0.0/128club-icon-transparent-black.png" download="128club-icon-transparent-black.png">下载 PNG</a>
-            <a class="btn btn-ghost" href="./assets/svg/top1-icon-transparent-black.svg" download="top1-icon-transparent-black.svg">下载 SVG</a>
-          </div>
-        </div>
-      </article>
-      <article class="asset-card">
-        <div class="stage checker-dark">
-          <img class="preview-square" src="./assets/svg/top1-icon-transparent-white.svg" alt="纯白 1-bit 图标（透明底）">
-        </div>
-        <div class="asset-meta">
-          <div class="asset-head">
-            <h3>纯白 1-bit 图标（透明底）</h3>
-            <span class="tag">透明底 PNG</span>
-          </div>
-          <p class="asset-desc">视频透明角标、深色摄影底图叠加、暗色周边印制</p>
-          <div class="asset-specs">
-            <code>128club-icon-transparent-white.png</code>
-            <span>1024 × 1024 px</span>
-          </div>
-          <div class="asset-actions">
-            <a class="btn btn-primary" href="https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v1.0.0/128club-icon-transparent-white.png" download="128club-icon-transparent-white.png">下载 PNG</a>
-            <a class="btn btn-ghost" href="./assets/svg/top1-icon-transparent-white.svg" download="top1-icon-transparent-white.svg">下载 SVG</a>
-          </div>
-        </div>
-      </article>
+        </article>
       </div>
     </section>
 
-    <section id="video-framing">
-      <div class="section-title">
-        <h2>分享会嘉宾视频包边素材（可选）</h2>
-        <span>不强制自剪，也可由主办方 10 秒免费无损包边</span>
+    <section id="motion-outro">
+      <div class="section-head">
+        <h2>3 秒电影级片尾动效、声标与封面模板（Release v2.0.0 · 5 件）</h2>
+        <span>4 模块语义 SVG 直出 · 60fps CFR 母带、定制声标 WAV 与嘉宾首帧封面模板示例直下</span>
       </div>
-      <div class="asset-grid">
-      <article class="asset-card">
-        <div class="stage surface-dark">
-          <div class="outro-frame" aria-label="3 秒黑金克制片尾预览">
-            <img src="./assets/svg/top1-lockup-horizontal-dark.svg" alt="128 俱乐部黑金片尾主标">
-            <span class="outro-rule"></span>
-            <span class="outro-caption">OUTRO · 3.0s · 1920×1080 · 30fps</span>
+
+      <div class="cinema-card">
+        <div class="cinema-viewport" aria-label="128 CLUB 3 秒电影级片尾与声标视觉卡片">
+          <div class="cinema-grid-bg"></div>
+          <span class="cinema-corner c-tl"></span>
+          <span class="cinema-corner c-tr"></span>
+          <span class="cinema-corner c-bl"></span>
+          <span class="cinema-corner c-br"></span>
+          <img class="cinema-emblem" src="assets/128club-emblem-dark.svg" alt="128 CLUB 统一内存晶格图腾电影片尾标识">
+          <div class="cinema-wordmark">128 CLUB</div>
+          <span class="cinema-caption">CINEMA OUTRO &amp; SONIC MARK · RELEASE v2.0.0</span>
+          <div class="cinema-sonic-strip">
+            <span>3.000s · 180 Frames</span>
+            <span>−16.0 LUFS / −5.2 dBTP</span>
+            <span>48kHz Stereo</span>
           </div>
         </div>
-        <div class="asset-meta">
-          <div class="asset-head">
-            <h3>3 秒黑金克制片尾 MP4</h3>
-            <span class="tag">16:9 MP4</span>
+        <div class="cinema-info">
+          <span class="cinema-badge">Release v2.0.0 · 5 份视听交付物</span>
+          <h3>4 模块物理咬合与定制电影声标母带</h3>
+          <p>直接驱动本品牌包内 4 个语义矢量模块（<code>block-pillar</code> / <code>block-top-bar</code> / <code>block-bus-arm</code> / <code>block-titanium-core</code>），呈现精密硅晶格落位与钛金扫光，同步提供 1080p/4K 有声母带、全零静音伴生版、无损声标 WAV 及 16:9 嘉宾首帧封面模板示例。</p>
+          <div class="cinema-specs">
+            <div class="cinema-spec-item"><span class="k">分辨率 / 帧率</span><span class="v">1080p / 4K · 60fps CFR</span></div>
+            <div class="cinema-spec-item"><span class="k">时长 / 落幅</span><span class="v">3.000s · 末帧全黑</span></div>
+            <div class="cinema-spec-item"><span class="k">音频响度标准</span><span class="v">−16.0 LUFS · −5.2 dBTP</span></div>
+            <div class="cinema-spec-item"><span class="k">分发渠道</span><span class="v">Release v2.0.0 直链</span></div>
           </div>
-          <p class="asset-desc">1920×1080 · 30fps · 静音，不强制自剪，也可由主办方 10 秒免费无损包边</p>
-          <div class="asset-specs">
-            <code>128club-outro-16x9-3s.mp4</code>
-            <span>1920 × 1080 · 3s</span>
+        </div>
+      </div>
+
+      <div class="outro-grid-3">
+        <article class="deliverable-card">
+          <div class="deliverable-top">
+            <h3>1080p 有声主版片尾</h3>
+            <span class="tag">1080p60 · 1.59 MB</span>
           </div>
+          <p class="asset-desc">1920×1080 60fps CFR，内嵌定制 3.000s 电影声标（−16.0 LUFS），适合常规分享与成片直接拼接。</p>
+          <code class="deliverable-file">128club-outro-v2-1080p60.mp4</code>
           <div class="asset-actions">
-            <a class="btn btn-primary" href="https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v1.1.0/128club-outro-16x9-3s.mp4" download="128club-outro-16x9-3s.mp4">下载 MP4</a>
+            <a class="btn btn-primary" href="https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v2.0.0/128club-outro-v2-1080p60.mp4" download="128club-outro-v2-1080p60.mp4">下载 1080p MP4</a>
           </div>
-        </div>
-      </article>
-      <article class="asset-card">
-        <div class="stage surface-dark">
-          <img class="preview-wide" src="https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v1.1.0/128club-intro-cover-r2-16x9.png" alt="16:9 嘉宾首帧封面构图参考图 PNG">
-        </div>
-        <div class="asset-meta">
-          <div class="asset-head">
-            <h3>16:9 嘉宾首帧封面构图参考图 PNG</h3>
-            <span class="tag">16:9 参考图</span>
+        </article>
+
+        <article class="deliverable-card">
+          <div class="deliverable-top">
+            <h3>4K 剪辑大师母带版</h3>
+            <span class="tag">4K 60fps · 5.27 MB</span>
           </div>
-          <p class="asset-desc">双周分享会横屏首帧构图与字号层级示范，便于嘉宾统一封面留白与视觉克制感</p>
-          <div class="asset-specs">
-            <code>128club-intro-cover-r2-16x9.png</code>
-            <span>1920 × 1080 px</span>
-          </div>
+          <p class="asset-desc">3840×2160 60fps CFR 高规格剪辑母带，含定制电影声标，适配 4K 工程时间线与大屏放映。</p>
+          <code class="deliverable-file">128club-outro-v2-4k60.mp4</code>
           <div class="asset-actions">
-            <a class="btn btn-primary" href="https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v1.1.0/128club-intro-cover-r2-16x9.png" download="128club-intro-cover-r2-16x9.png">下载 PNG</a>
+            <a class="btn btn-primary" href="https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v2.0.0/128club-outro-v2-4k60.mp4" download="128club-outro-v2-4k60.mp4">下载 4K MP4</a>
           </div>
-        </div>
-      </article>
+        </article>
+
+        <article class="deliverable-card">
+          <div class="deliverable-top">
+            <h3>1080p 全零静音伴生版</h3>
+            <span class="tag">1080p60 · 1.50 MB</span>
+          </div>
+          <p class="asset-desc">1920×1080 60fps CFR，全零采样静音音轨，适合自带背景音乐或需独立收尾混音的剪辑工程。</p>
+          <code class="deliverable-file">128club-outro-v2-silent-1080p60.mp4</code>
+          <div class="asset-actions">
+            <a class="btn btn-primary" href="https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v2.0.0/128club-outro-v2-silent-1080p60.mp4" download="128club-outro-v2-silent-1080p60.mp4">下载静音版 MP4</a>
+          </div>
+        </article>
+      </div>
+
+      <div class="outro-grid-2">
+        <article class="deliverable-card">
+          <div class="deliverable-top">
+            <h3>无损电影声标音频母带</h3>
+            <span class="tag">WAV · 3.000s · 563 KB</span>
+          </div>
+          <p class="asset-desc">PCM s16le 48kHz 双声道无损声标 WAV（−16.0 LUFS / −5.2 dBTP），供音视频剪辑软件单独叠轨使用。</p>
+          <code class="deliverable-file">outro_v2_audio_only.wav</code>
+          <div class="asset-actions">
+            <a class="btn btn-ghost" href="https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v2.0.0/outro_v2_audio_only.wav" download="outro_v2_audio_only.wav">下载无损 WAV</a>
+          </div>
+        </article>
+
+        <article class="deliverable-card">
+          <div class="deliverable-top">
+            <h3>16:9 嘉宾首帧封面（模板示例）</h3>
+            <span class="tag tag-sample">模板示例 · 1920×1080 PNG</span>
+          </div>
+          <p class="asset-desc"><strong>模板示例</strong>：展示 16:9 分享视频嘉宾首帧封面的版式规范与留白比例（含示例文案，正式发布前请替换为当期期号与主讲人信息）。</p>
+          <code class="deliverable-file">128club-intro-cover-v2-16x9.png</code>
+          <div class="asset-actions">
+            <a class="btn btn-ghost" href="https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v2.0.0/128club-intro-cover-v2-16x9.png" download="128club-intro-cover-v2-16x9.png">下载模板示例 PNG</a>
+          </div>
+        </article>
       </div>
     </section>
 
     <section id="tokens">
-      <div class="section-title">
+      <div class="section-head">
         <h2>官方色彩 Token 与留白规范</h2>
-        <span>点击任意色卡即可复制 HEX 色值</span>
+        <span>点击任意色卡一键复制 HEX 色值</span>
       </div>
       <div class="token-grid">
-        <button type="button" class="token-card" data-copy="#111317">
+        <div class="token-card" role="button" tabindex="0" data-copy="#0E0E11">
+          <div class="swatch" style="background:#0E0E11"></div>
+          <div class="token-name">影院曜黑</div>
+          <div class="token-hex-row"><span class="token-hex">#0E0E11</span><span class="copy-pill">点击复制</span></div>
+          <div class="token-role">暗色方形头像实底与电影感暗调展示背景</div>
+        </div>
+        <div class="token-card" role="button" tabindex="0" data-copy="#111317">
           <div class="swatch" style="background:#111317"></div>
-          <div class="token-name">黑曜石炭黑</div>
-          <div class="token-hex-row"><span>#111317</span><span class="copy-pill">点击复制</span></div>
-          <div class="token-role">暗调默认背景；浅底全部主文字与数字前景（AAA 16.63:1）</div>
-        </button>
-        <button type="button" class="token-card" data-copy="#F5F2EB">
+          <div class="token-name">黑曜炭</div>
+          <div class="token-hex-row"><span class="token-hex">#111317</span><span class="copy-pill">点击复制</span></div>
+          <div class="token-role">浅底主图腾三块与全部浅底主文字前景</div>
+        </div>
+        <div class="token-card" role="button" tabindex="0" data-copy="#F5F2EB">
           <div class="swatch" style="background:#F5F2EB"></div>
-          <div class="token-name">画廊米白</div>
-          <div class="token-hex-row"><span>#F5F2EB</span><span class="copy-pill">点击复制</span></div>
-          <div class="token-role">暗底主标前景；浅调默认画廊背景（AAA 16.63:1）</div>
-        </button>
-        <button type="button" class="token-card" data-copy="#C8A96E">
+          <div class="token-name">画廊象牙白</div>
+          <div class="token-hex-row"><span class="token-hex">#F5F2EB</span><span class="copy-pill">点击复制</span></div>
+          <div class="token-role">暗底主图腾三块、主文字及浅色头像实底</div>
+        </div>
+        <div class="token-card" role="button" tabindex="0" data-copy="#C8A96E">
           <div class="swatch" style="background:#C8A96E"></div>
-          <div class="token-name">钛金（暗底）</div>
-          <div class="token-hex-row"><span>#C8A96E</span><span class="copy-pill">点击复制</span></div>
-          <div class="token-role">暗底基准短线与强调元素（对炭黑 AAA 8.28:1）</div>
-        </button>
-        <button type="button" class="token-card" data-copy="#9E7D43">
+          <div class="token-name">香槟钛金（暗底）</div>
+          <div class="token-hex-row"><span class="token-hex">#C8A96E</span><span class="copy-pill">点击复制</span></div>
+          <div class="token-role">暗底核心块 <code>block-titanium-core</code> 与高光强调</div>
+        </div>
+        <div class="token-card" role="button" tabindex="0" data-copy="#9E7D43">
           <div class="swatch" style="background:#9E7D43"></div>
           <div class="token-name">深钛金（浅底）</div>
-          <div class="token-hex-row"><span>#9E7D43</span><span class="copy-pill">点击复制</span></div>
-          <div class="token-role">仅限浅底装饰短线使用，请勿用于浅底正文或小字</div>
-        </button>
+          <div class="token-hex-row"><span class="token-hex">#9E7D43</span><span class="copy-pill">点击复制</span></div>
+          <div class="token-role">浅底核心块专用高对比金属金，勿作浅底小字</div>
+        </div>
+        <div class="token-card" role="button" tabindex="0" data-copy="#8E95A2">
+          <div class="swatch" style="background:#8E95A2"></div>
+          <div class="token-name">氧化铝灰</div>
+          <div class="token-hex-row"><span class="token-hex">#8E95A2</span><span class="copy-pill">点击复制</span></div>
+          <div class="token-role">暗底英文副标 <code>128 CLUB</code> 与次级技术说明</div>
+        </div>
       </div>
-      <div class="rules-box">
-        <ul>
-          <li><strong>最小安全留白 0.25H</strong>：<span>Logo 四周至少保留主体高度四分之一的净空，避免贴边裁切或与文字拥挤。</span></li>
-          <li><strong>暗底英文副标辅助色</strong>：<span>氧化铝灰 <code>#8E95A2</code>（对炭黑 AA 6.17:1），浅底文字统一使用炭黑 <code>#111317</code>。</span></li>
-          <li><strong>禁用红线</strong>：<span>严禁拉伸变形、倾斜旋转、添加外发光、投影、赛博渐变或浮雕效果；严禁在 Logo 上叠加二维码或导流文字。</span></li>
-        </ul>
+      <div class="rules-grid">
+        <div class="rules-box">
+          <h3>安全留白与 4 模块结构</h3>
+          <ul>
+            <li><strong>最小安全留白 0.25H</strong>：<span>图腾或组合主标四周至少保留主体高度四分之一净空，避免贴边或与文案挤压。</span></li>
+            <li><strong>独立语义路径</strong>：<span>全部 9 份 SVG 完整保留 <code>block-pillar</code>、<code>block-top-bar</code>、<code>block-bus-arm</code>、<code>block-titanium-core</code>。</span></li>
+            <li><strong>跨平台零偏差</strong>：<span>所有中英文均已 100% 转为纯矢量路径，无外部字体依赖，任意设备渲染零回退。</span></li>
+          </ul>
+        </div>
+        <div class="rules-box">
+          <h3>品牌禁用红线</h3>
+          <ul>
+            <li><strong>禁止几何畸变</strong>：<span>严禁非等比拉伸、倾斜旋转、增删 45° 倒角或改动 4 模块间等宽通道间隙。</span></li>
+            <li><strong>禁止廉价装饰</strong>：<span>严禁添加霓虹外发光、投影、浮雕、彩虹渐变或私自更换非官方色值。</span></li>
+            <li><strong>禁止叠加导流</strong>：<span>严禁在主标本体上叠加二维码、营销角标或任何商业导流文字。</span></li>
+          </ul>
+        </div>
       </div>
     </section>
 
     <section id="agent-curl">
-      <div class="section-title">
-        <h2>AI Agent 与海报脚本直链</h2>
-        <span>供自动化海报工作流或命令行直接拉取</span>
+      <div class="section-head">
+        <h2>AI Agent 与脚本公开直链（Pages SVG + Release v2.0.0）</h2>
+        <span>供自动化海报工作流、剪辑封装脚本、CI 与命令行一键拉取</span>
       </div>
       <div class="code-card">
         <div class="code-bar">
-          <span>curl 直链清单（HTTPS 静态托管）</span>
+          <span>Pages: assets/*.svg · Release v2.0.0: ZIP / PNG / MP4 / WAV</span>
           <button type="button" class="btn btn-ghost" id="copy-curl-btn">复制全部命令</button>
         </div>
-        <pre class="curl-box" id="curl-content"># 下载完整打包（6 PNG + 6 SVG + 使用说明）
-curl -fsSLO https://newdreamjim-bot.github.io/128club-brand-kit/128club-logo-kit-v1.0.zip
+        <pre class="curl-box" id="curl-content"># 1. 一键下载 v2.0 完整品牌包 ZIP（Release v2.0.0 · 内含 svg/ 9 文件 + png/ 9 文件 + README.md）
+curl -fsSLO https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v2.0.0/128club-brand-kit-v2.0.zip
 
-# 按需直取透明底横版主标（1440x384）
-curl -fsSLO https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v1.0.0/128club-logo-horizontal-light.png
-curl -fsSLO https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v1.0.0/128club-logo-horizontal-dark.png
+# 2. 按需直取纯矢量 SVG（GitHub Pages 静态直链）
+curl -fsSLO https://newdreamjim-bot.github.io/128club-brand-kit/assets/128club-lockup-horizontal-dark.svg
+curl -fsSLO https://newdreamjim-bot.github.io/128club-brand-kit/assets/128club-lockup-horizontal-light.svg
+curl -fsSLO https://newdreamjim-bot.github.io/128club-brand-kit/assets/128club-lockup-stacked-dark.svg
+curl -fsSLO https://newdreamjim-bot.github.io/128club-brand-kit/assets/128club-emblem-dark.svg
+curl -fsSLO https://newdreamjim-bot.github.io/128club-brand-kit/assets/128club-emblem-light.svg
+curl -fsSLO https://newdreamjim-bot.github.io/128club-brand-kit/assets/128club-icon-dark.svg
+curl -fsSLO https://newdreamjim-bot.github.io/128club-brand-kit/assets/128club-icon-light.svg
+curl -fsSLO https://newdreamjim-bot.github.io/128club-brand-kit/assets/128club-icon-1bit-black.svg
+curl -fsSLO https://newdreamjim-bot.github.io/128club-brand-kit/assets/128club-icon-1bit-white.svg
 
-# 按需直取方形图标（1024x1024）
-curl -fsSLO https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v1.0.0/128club-icon-dark.png
-curl -fsSLO https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v1.0.0/128club-icon-light.png
-curl -fsSLO https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v1.0.0/128club-icon-transparent-black.png
-curl -fsSLO https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v1.0.0/128club-icon-transparent-white.png
+# 3. 按需直取超清无损 PNG（Release v2.0.0）
+curl -fsSLO https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v2.0.0/128club-lockup-horizontal-dark.png
+curl -fsSLO https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v2.0.0/128club-lockup-horizontal-light.png
+curl -fsSLO https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v2.0.0/128club-lockup-stacked-dark.png
+curl -fsSLO https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v2.0.0/128club-emblem-dark.png
+curl -fsSLO https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v2.0.0/128club-emblem-light.png
+curl -fsSLO https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v2.0.0/128club-icon-dark.png
+curl -fsSLO https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v2.0.0/128club-icon-light.png
+curl -fsSLO https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v2.0.0/128club-icon-1bit-black.png
+curl -fsSLO https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v2.0.0/128club-icon-1bit-white.png
 
-# 按需直取分享会嘉宾视频包边素材（可选 · v1.1.0）
-curl -fsSLO https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v1.1.0/128club-outro-16x9-3s.mp4
-curl -fsSLO https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v1.1.0/128club-intro-cover-r2-16x9.png</pre>
+# 4. 按需直取 3 秒电影级片尾、无损声标 WAV 与 16:9 嘉宾首帧封面模板示例（Release v2.0.0）
+curl -fsSLO https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v2.0.0/128club-outro-v2-1080p60.mp4
+curl -fsSLO https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v2.0.0/128club-outro-v2-4k60.mp4
+curl -fsSLO https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v2.0.0/128club-outro-v2-silent-1080p60.mp4
+curl -fsSLO https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v2.0.0/outro_v2_audio_only.wav
+curl -fsSLO https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v2.0.0/128club-intro-cover-v2-16x9.png</pre>
       </div>
     </section>
   </main>
 
   <footer class="wrap">
-    <span>128 俱乐部（128 CLUB）· Scheme B v2 官方品牌素材</span>
+    <span>128 俱乐部（128 CLUB）· Brand Kit v2.0 统一内存晶格图腾</span>
     <span>不收费 · 不卖课 · 零广告 · 只聊真机实操</span>
   </footer>
 
   <script>
     (function () {
-      function copyText(text, onDone) {
-        if (navigator.clipboard && navigator.clipboard.writeText) {
-          navigator.clipboard.writeText(text).then(onDone).catch(function () { fallbackCopy(text, onDone); });
-        } else {
-          fallbackCopy(text, onDone);
+      async function copyText(text) {
+        if (window.isSecureContext && navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+          try {
+            await navigator.clipboard.writeText(text);
+            return true;
+          } catch (err) {
+            // Fallback to execCommand below
+          }
         }
-      }
-      function fallbackCopy(text, onDone) {
         var ta = document.createElement('textarea');
         ta.value = text;
+        ta.setAttribute('readonly', '');
         ta.style.position = 'fixed';
+        ta.style.top = '-9999px';
+        ta.style.left = '-9999px';
         ta.style.opacity = '0';
         document.body.appendChild(ta);
+        ta.focus();
         ta.select();
-        try { document.execCommand('copy'); } catch (e) {}
-        document.body.removeChild(ta);
-        onDone();
+        var ok = false;
+        try {
+          ok = document.execCommand('copy') === true;
+        } catch (err) {
+          ok = false;
+        } finally {
+          document.body.removeChild(ta);
+        }
+        return ok;
       }
+
+      function selectElementText(el) {
+        if (!el || !window.getSelection || !document.createRange) return;
+        try {
+          var range = document.createRange();
+          range.selectNodeContents(el);
+          var sel = window.getSelection();
+          sel.removeAllRanges();
+          sel.addRange(range);
+        } catch (err) {}
+      }
+
       document.querySelectorAll('.token-card').forEach(function (card) {
-        card.addEventListener('click', function () {
+        var timerId = null;
+        async function handleTokenCopy() {
           var hex = card.getAttribute('data-copy');
           var pill = card.querySelector('.copy-pill');
-          copyText(hex, function () {
+          var hexEl = card.querySelector('.token-hex');
+          if (!hex || !pill) return;
+          if (timerId) {
+            clearTimeout(timerId);
+            timerId = null;
+          }
+          var ok = await copyText(hex);
+          if (ok === true) {
+            pill.classList.remove('is-error');
+            pill.classList.add('is-success');
             pill.textContent = '已复制';
-            setTimeout(function () { pill.textContent = '点击复制'; }, 1400);
-          });
+            timerId = setTimeout(function () {
+              pill.classList.remove('is-success');
+              pill.textContent = '点击复制';
+            }, 1500);
+          } else {
+            pill.classList.remove('is-success');
+            pill.classList.add('is-error');
+            pill.textContent = '复制失败，请手动选中复制';
+            selectElementText(hexEl);
+            timerId = setTimeout(function () {
+              pill.classList.remove('is-error');
+              pill.textContent = '点击复制';
+            }, 4000);
+          }
+        }
+        card.addEventListener('click', handleTokenCopy);
+        card.addEventListener('keydown', function (ev) {
+          if (ev.key === 'Enter' || ev.key === ' ') {
+            ev.preventDefault();
+            handleTokenCopy();
+          }
         });
       });
+
       var curlBtn = document.getElementById('copy-curl-btn');
       var curlPre = document.getElementById('curl-content');
       if (curlBtn && curlPre) {
-        curlBtn.addEventListener('click', function () {
-          copyText(curlPre.textContent, function () {
-            curlBtn.textContent = '已复制命令';
-            setTimeout(function () { curlBtn.textContent = '复制全部命令'; }, 1500);
-          });
+        var curlTimerId = null;
+        curlBtn.addEventListener('click', async function () {
+          if (curlTimerId) {
+            clearTimeout(curlTimerId);
+            curlTimerId = null;
+          }
+          var ok = await copyText(curlPre.textContent);
+          if (ok === true) {
+            curlBtn.classList.remove('is-error');
+            curlBtn.textContent = '已复制';
+            curlTimerId = setTimeout(function () {
+              curlBtn.textContent = '复制全部命令';
+            }, 1500);
+          } else {
+            curlBtn.classList.add('is-error');
+            curlBtn.textContent = '复制失败，请手动选中复制';
+            selectElementText(curlPre);
+            curlTimerId = setTimeout(function () {
+              curlBtn.classList.remove('is-error');
+              curlBtn.textContent = '复制全部命令';
+            }, 4000);
+          }
         });
       }
     })();

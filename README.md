@@ -1,58 +1,121 @@
-# 128 俱乐部（128 CLUB）官方品牌 Logo 下载包
+# 128 俱乐部（128 CLUB）官方品牌视觉包 v2.0
 
-在线下载页：https://newdreamjim-bot.github.io/128club-brand-kit/
+在线展示页：<https://newdreamjim-bot.github.io/128club-brand-kit/>  
+发布版本：`v2.0.0` · 统一内存晶格图腾（Unified Memory Silicon Lattice Emblem）
 
-本仓库提供 **128 俱乐部（128 CLUB）** 十年期官方主标（`Scheme B v2` · 极简精密数字印章）的高清 PNG、纯矢量 SVG 及一键打包下载，供分享会嘉宾制作预热海报、活动物料与自动化脚本直取。
+本品牌包提供 **128 俱乐部（128 CLUB）** 官方视觉母标 v2.0 全套纯矢量 SVG、超清 PNG、3 秒电影级片尾动效母带与声标资产、一键压缩包及视觉使用规范，供嘉宾海报、活动物料、视频片尾、表单抬头与自动化工作流直取。
 
-## 一键打包
+---
 
-- `128club-logo-kit-v1.0.zip`（含全部 6 张高清 PNG + 6 份纯矢量 SVG + `README.txt` 使用说明）
+## 分发架构与目录说明
 
-## 图形文件清单
+为保持线上静态仓库轻量且所有公开直链稳定可达，v2.0 采用双层托管结构：
 
-### 高清 PNG（GitHub Release `v1.0.0` 直链 + ZIP 内含）
+- **GitHub Pages（`main:/`）**：托管展示页 `index.html`、`README.md` 与 `assets/` 目录下的 **9 份纯矢量 SVG**（`assets/128club-*.svg`）。
+- **GitHub Release `v2.0.0`**：托管全部二进制交付物，共 15 件，包括 `128club-brand-kit-v2.0.zip`、**9 张无损超清 PNG**（`128club-*.png`）以及 **5 份片尾 / 声标 / 封面模板示例**。
+- **ZIP 压缩包目录结构（解压后共 19 个干净文件）**：
+  - `svg/`：9 份纯矢量 SVG
+  - `png/`：9 张超清 PNG
+  - `README.md`：本品牌使用规范（与仓库根 `README.md` 逐字节一致）
 
-| Release 资产 | 尺寸 | 底色 | 适用场景 |
-| :--- | :--- | :--- | :--- |
-| [`128club-logo-horizontal-light.png`](https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v1.0.0/128club-logo-horizontal-light.png) | `1440 × 384` | 透明底 | 浅色海报、表单顶部 Logo、浅色文档抬头 |
-| [`128club-logo-horizontal-dark.png`](https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v1.0.0/128club-logo-horizontal-dark.png) | `1440 × 384` | 透明底 | 暗色海报、黑曜石主题封面、深色视频片头 |
-| [`128club-icon-light.png`](https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v1.0.0/128club-icon-light.png) | `1024 × 1024` | `#F5F2EB` 实底 | 浅色头像、卡片角标、印刷贴纸 |
-| [`128club-icon-dark.png`](https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v1.0.0/128club-icon-dark.png) | `1024 × 1024` | `#111317` 实底 | 默认主头像、GitHub 图标、暗调角标 |
-| [`128club-icon-transparent-black.png`](https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v1.0.0/128club-icon-transparent-black.png) | `1024 × 1024` | 透明底纯黑 | 浅底水印、单色印制与激光雕刻 |
-| [`128club-icon-transparent-white.png`](https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v1.0.0/128club-icon-transparent-white.png) | `1024 × 1024` | 透明底纯白 | 深色底图叠加、视频透明水印 |
+---
 
-### 纯矢量 SVG（`assets/svg/`）
+## 一键下载（Release `v2.0.0`）
 
-全部 SVG 均为纯数学路径与转曲轮廓，无 `<text>` 标签、无外部字体或网络依赖：
+- 完整矢量与位图压缩包（19 文件）：  
+  [`128club-brand-kit-v2.0.zip`](https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v2.0.0/128club-brand-kit-v2.0.zip)
 
-- `assets/svg/top1-lockup-horizontal-light.svg`
-- `assets/svg/top1-lockup-horizontal-dark.svg`
-- `assets/svg/top1-icon-light.svg`
-- `assets/svg/top1-icon-dark.svg`
-- `assets/svg/top1-icon-transparent-black.svg`
-- `assets/svg/top1-icon-transparent-white.svg`
+---
 
-### 分享会嘉宾视频包边素材（GitHub Release `v1.1.0` · 可选）
+## 设计语言与 4 模块几何结构
 
-不强制自剪，也可由主办方 10 秒免费无损包边：
+主标以统一内存硅晶格与精密 CNC 硬件徽章为灵感，在 `1:1` 正方形模块网格中以等宽负空间通道与严格 `45°` 倒角构筑出抽象的 `128` 拓扑结构：
 
-| Release 资产 | 规格 | 说明 |
+| 语义 ID | 模块名称 | 几何与视觉角色 |
 | :--- | :--- | :--- |
-| [`128club-outro-16x9-3s.mp4`](https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v1.1.0/128club-outro-16x9-3s.mp4) | `1920 × 1080 · 30fps · 3s · 静音` | 3 秒黑金克制片尾 MP4（不强制自剪，也可由主办方 10 秒免费无损包边） |
-| [`128club-intro-cover-r2-16x9.png`](https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v1.1.0/128club-intro-cover-r2-16x9.png) | `1920 × 1080 · 16:9` | 16:9 嘉宾首帧封面构图参考图 PNG |
+| `block-pillar` | 左竖柱（Pillar） | 贯通全高，左上与左下 `45°` 外轮廓倒角，确立垂直基准与「1」的秩序感 |
+| `block-top-bar` | 上中横条（Top Bar） | 齐平顶边，位于左柱与折臂之间，构成顶部闭环节奏 |
+| `block-bus-arm` | 中右折臂（Unified Bus Arm） | 右上 `45°` 切入、右下肘 `45°` 弯折、左上肩 `45°` 垂直贯通到底边，象征高速统一内存总线 |
+| `block-titanium-core` | 右下核心块（Titanium Core） | 齐平右边与底边，左上与右下 `45°` 平行倒角，独立以钛金色高亮核心算力单元 |
+
+> 全部 9 份 SVG 均严格保留上述 4 个语义 `<path id="...">`（包裹于 `<g id="emblem-128">`），且所有中英文文字均已 100% 转曲为纯数学 `<path>`（**0 `<text>` 标签、0 外部字体依赖、0 位图嵌图**），可直接用于印刷、前端内联与 60fps 动效工程。
+
+---
+
+## 品牌主标与图腾资产清单（9 SVG + 9 PNG）
+
+> 纯矢量 SVG 由 GitHub Pages `assets/` 托管；超清无损 PNG 由 GitHub Release `v2.0.0` 托管（ZIP 内分别归档于 `svg/` 与 `png/`）。
+
+| 资产名称 | PNG 尺寸 | 底色 | 适用场景 | 直链下载 |
+| :--- | :--- | :--- | :--- | :--- |
+| `128club-lockup-horizontal-dark` | `1600 × 420` | 透明底 | 暗色网页抬头、活动海报、深色 PPT 与视频片头 | [SVG](https://newdreamjim-bot.github.io/128club-brand-kit/assets/128club-lockup-horizontal-dark.svg) · [PNG](https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v2.0.0/128club-lockup-horizontal-dark.png) |
+| `128club-lockup-horizontal-light` | `1600 × 420` | 透明底 | 腾讯问卷顶部 Logo、白底海报与浅色文档抬头 | [SVG](https://newdreamjim-bot.github.io/128club-brand-kit/assets/128club-lockup-horizontal-light.svg) · [PNG](https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v2.0.0/128club-lockup-horizontal-light.png) |
+| `128club-lockup-stacked-dark` | `1024 × 1024` | 透明底 | 居中展示封面、主视觉海报与片尾定格锁位 | [SVG](https://newdreamjim-bot.github.io/128club-brand-kit/assets/128club-lockup-stacked-dark.svg) · [PNG](https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v2.0.0/128club-lockup-stacked-dark.png) |
+| `128club-emblem-dark` | `1024 × 1024` | 透明底 | 暗底单图腾主用（画廊象牙白 + 香槟钛金） | [SVG](https://newdreamjim-bot.github.io/128club-brand-kit/assets/128club-emblem-dark.svg) · [PNG](https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v2.0.0/128club-emblem-dark.png) |
+| `128club-emblem-light` | `1024 × 1024` | 透明底 | 浅底单图腾主用（黑曜炭 + 深钛金） | [SVG](https://newdreamjim-bot.github.io/128club-brand-kit/assets/128club-emblem-light.svg) · [PNG](https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v2.0.0/128club-emblem-light.png) |
+| `128club-icon-dark` | `1024 × 1024` | `#0E0E11` 实底 | 官方主头像、App Icon、GitHub/社群圆方裁切安全版 | [SVG](https://newdreamjim-bot.github.io/128club-brand-kit/assets/128club-icon-dark.svg) · [PNG](https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v2.0.0/128club-icon-dark.png) |
+| `128club-icon-light` | `1024 × 1024` | `#F5F2EB` 实底 | 浅色系头像、卡片角标、贴纸与印刷标徽 | [SVG](https://newdreamjim-bot.github.io/128club-brand-kit/assets/128club-icon-light.svg) · [PNG](https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v2.0.0/128club-icon-light.png) |
+| `128club-icon-1bit-black` | `1024 × 1024` | 透明底纯黑 | 浅底单色印章、激光雕刻、黑白文档盖章 | [SVG](https://newdreamjim-bot.github.io/128club-brand-kit/assets/128club-icon-1bit-black.svg) · [PNG](https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v2.0.0/128club-icon-1bit-black.png) |
+| `128club-icon-1bit-white` | `1024 × 1024` | 透明底纯白 | 视频透明角标、深色摄影底图叠加、单色丝印 | [SVG](https://newdreamjim-bot.github.io/128club-brand-kit/assets/128club-icon-1bit-white.svg) · [PNG](https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v2.0.0/128club-icon-1bit-white.png) |
+
+---
+
+## 3 秒电影级片尾动效、声标与封面模板示例（Release `v2.0.0` · 5 件）
+
+全部三条片尾均为 `3.000s`（180 帧、60fps CFR、H.264 High、BT.709、末帧全黑），有声版母带响度为 `-16.0 LUFS` / `-5.2 dBTP`，静音伴生版音轨采样全零。
+
+| 文件名 | 规格与体积 | 说明 | 直链下载 |
+| :--- | :--- | :--- | :--- |
+| `128club-outro-v2-1080p60.mp4` | 1080p 60fps · 1.59 MB | 含定制电影声标主版，适合常规分享与成片直接拼接 | [下载 MP4](https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v2.0.0/128club-outro-v2-1080p60.mp4) |
+| `128club-outro-v2-4k60.mp4` | 4K 60fps · 5.27 MB | 剪辑大师母带版（3840×2160），含定制电影声标 | [下载 MP4](https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v2.0.0/128club-outro-v2-4k60.mp4) |
+| `128club-outro-v2-silent-1080p60.mp4` | 1080p 60fps · 1.50 MB | 全零静音伴生版，适合已含配乐或需自定义收尾音频的成片 | [下载 MP4](https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v2.0.0/128club-outro-v2-silent-1080p60.mp4) |
+| `outro_v2_audio_only.wav` | 3.000s PCM 48kHz · 563 KB | 无损电影声标 WAV 立体声母带（`-16.0 LUFS`） | [下载 WAV](https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v2.0.0/outro_v2_audio_only.wav) |
+| `128club-intro-cover-v2-16x9.png` | 1920×1080 PNG · 160 KB | **模板示例**：16:9 嘉宾首帧封面排版参考示例，实际发布时请替换为当期期号、主题与主讲人信息 | [下载模板示例 PNG](https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v2.0.0/128club-intro-cover-v2-16x9.png) |
+
+---
 
 ## 官方色彩 Token
 
-| 名称 | HEX | 用途 |
+| 名称 | HEX | 用途说明 |
 | :--- | :--- | :--- |
-| 黑曜石炭黑（Obsidian） | `#111317` | 暗调默认背景；浅底全部主文字与数字前景（AAA `16.63:1`） |
-| 画廊米白（Gallery White） | `#F5F2EB` | 暗底主标前景；浅调默认画廊背景（AAA `16.63:1`） |
-| 钛金（Titanium Gold · 暗底） | `#C8A96E` | 暗底装饰短线与强调元素（AAA `8.28:1`） |
-| 深钛金（Bronze Gold · 浅底） | `#9E7D43` | 仅限浅底装饰短线，请勿用于浅底小字 |
-| 氧化铝灰（Anodized Gray） | `#8E95A2` | 暗底英文副标（AA `6.17:1`） |
+| 影院曜黑（Cinema Obsidian） | `#0E0E11` | 暗色方形图标实底与深邃影院级展示底色 |
+| 黑曜炭（Obsidian Charcoal） | `#111317` | 浅底主图腾三块与全部浅底主文字前景 |
+| 画廊象牙白（Gallery Ivory） | `#F5F2EB` | 暗底主图腾三块、暗底主文字与浅色图标实底 |
+| 香槟钛金（Champagne Titanium） | `#C8A96E` | 暗底核心块（`block-titanium-core`）与品牌强调色 |
+| 深钛金（Deep Titanium） | `#9E7D43` | 浅底核心块（`block-titanium-core`）专用高对比金 |
+| 氧化铝灰（Anodized Aluminum） | `#8E95A2` | 暗底英文副标（`128 CLUB`）与次级说明文字 |
 
-## 使用红线
+---
 
-- **最小安全留白**：Logo 四周至少留出 `0.25H`（主体高度四分之一）净空。
-- **禁止改动形态**：严禁拉扯变形、旋转倾斜、加外发光、加投影、加渐变或立体浮雕。
-- **禁止叠加导流**：严禁在 Logo 上叠加二维码、广告标签或站外导流文案。
+## 最小留白与禁用红线
+
+- **最小安全留白 `0.25H`**：图腾或组合主标四周至少保留主体高度 `25%`（`0.25H`）的净空区域，避免贴边裁切或与相邻文案拥挤。
+- **头像安全区**：方形实底图标（`128club-icon-dark` / `128club-icon-light`）已按 `65.6%` 光学占比内置圆形与圆角方形裁切安全边距，请直接使用原图，勿二次放大裁切。
+- **严禁破坏结构**：严禁非等比拉伸、倾斜旋转、更改 4 模块相对位置与通道间隙、或私自替换核心块配色。
+- **严禁廉价特效**：严禁添加霓虹外发光、重阴影、彩虹渐变、浮雕描边，或在主标上叠加二维码、广告贴片与导流文字。
+
+---
+
+## 命令行快速拉取（`curl`）
+
+```bash
+# 一键拉取完整品牌包 ZIP（Release v2.0.0）
+curl -fsSLO https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v2.0.0/128club-brand-kit-v2.0.zip
+
+# 按需拉取纯矢量 SVG（GitHub Pages 静态直链）
+curl -fsSLO https://newdreamjim-bot.github.io/128club-brand-kit/assets/128club-lockup-horizontal-dark.svg
+curl -fsSLO https://newdreamjim-bot.github.io/128club-brand-kit/assets/128club-lockup-horizontal-light.svg
+curl -fsSLO https://newdreamjim-bot.github.io/128club-brand-kit/assets/128club-emblem-dark.svg
+
+# 按需拉取超清 PNG（Release v2.0.0）
+curl -fsSLO https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v2.0.0/128club-lockup-horizontal-dark.png
+curl -fsSLO https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v2.0.0/128club-lockup-horizontal-light.png
+curl -fsSLO https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v2.0.0/128club-icon-dark.png
+
+# 按需拉取 3 秒电影级片尾、声标 WAV 与嘉宾首帧封面模板示例（Release v2.0.0）
+curl -fsSLO https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v2.0.0/128club-outro-v2-1080p60.mp4
+curl -fsSLO https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v2.0.0/128club-outro-v2-4k60.mp4
+curl -fsSLO https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v2.0.0/128club-outro-v2-silent-1080p60.mp4
+curl -fsSLO https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v2.0.0/outro_v2_audio_only.wav
+curl -fsSLO https://github.com/newdreamjim-bot/128club-brand-kit/releases/download/v2.0.0/128club-intro-cover-v2-16x9.png
+```
